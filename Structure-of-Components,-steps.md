@@ -9,7 +9,7 @@
 ### 5. **ContactForm.js**
 ### 6. **ConsultationForm.js**
 ### 7. **AddressDetails.js**
-### 
+
 
 ## Steps of completing the project:
 
@@ -17,9 +17,15 @@
 
 1) **Header.js**
 2) **NavBar.js**
-3) **Main.js**
+3) **MainSlide.js**
 4) **Footer.js**
+5) ****
 
+2. Install ReactRouter
+
+```
+npm install --save react-router
+```
 
 
 ## Note during building the app:
