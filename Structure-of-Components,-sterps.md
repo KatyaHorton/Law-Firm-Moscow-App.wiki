@@ -1,0 +1,31 @@
+## Structure of Components: 
+
+## **App.js** component 
+
+### 1. **Header.js**
+### 2. **NavBar.js**
+### 3. **Main.js**
+### 4. **Footer.js**
+### 5. **ContactForm.js**
+### 6. **ConsultationForm.js**
+### 7. **AddressDetails.js**
+### 
+
+## Steps of completing the project:
+
+1. Create "main components":
+
+1) **Header.js**
+2) **NavBar.js**
+3) **Main.js**
+4) **Footer.js**
+
+
+
+## Note during building the app:
+
+### 1. Opacity
+
+To set the opacity only of the background, without effecting the text of the div, use the [Alpha Channel Colour Nota](https://www.designcise.com/web/tutorial/how-to-apply-css-opacity-to-background-color-only)
+
+
