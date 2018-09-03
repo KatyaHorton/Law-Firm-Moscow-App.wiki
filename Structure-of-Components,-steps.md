@@ -34,4 +34,17 @@ npm install --save react-router
 
 To set the opacity only of the background, without effecting the text of the div, use the [Alpha Channel Colour Nota](https://www.designcise.com/web/tutorial/how-to-apply-css-opacity-to-background-color-only)
 
+### 2. Access outer folder
+
+```../``` takes you one folder up the directory tree. Then, select the appropriate folder and its contents.
+
+Example: 
+
+```Javascript
+import  logo  from '../images/law.jpg'
+```
+
+### 3. React state content 
+
+React state content should not contain components
 
