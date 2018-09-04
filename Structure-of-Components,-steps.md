@@ -2,13 +2,13 @@
 
 ## **App.js** component 
 
-### 1. **Header.js**
-### 2. **NavBar.js**
-### 3. **Main.js**
-### 4. **Footer.js**
-### 5. **ContactForm.js**
-### 6. **ConsultationForm.js**
-### 7. **AddressDetails.js**
+ 1. Header.js
+ 2. NavBar.js
+ 3. Main.js
+ 4. Footer.js
+ 5. ContactForm.js
+ 6. ConsultationForm.js
+ 7. AddressDetails.js
 
 
 ## Steps of completing the project:
@@ -29,7 +29,20 @@ npm install --save react-router
 
 3. Create underclass components in a separate folders to make the structure clean and understandable. 
 
-4. Create Yandex Link 
+4. Create Yandex Link for displaying the location of the company 
+
+5. To use API in the project we install ``superagent`` library
+
+```
+npm install --save superagent
+```
+
+- import the library to **News.js**
+
+```
+import Request from 'superagent'
+```
+
 
 --------
 
@@ -59,4 +72,8 @@ import  logo  from '../images/law.jpg'
 ### 3. React state content 
 
 React state content should not contain components
+
+### 4. CORS
+
+To use APIs CORS should be enabled (class origin scripting)
 
