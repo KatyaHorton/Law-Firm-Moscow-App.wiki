@@ -29,7 +29,8 @@ npm install --save react-router
 
 3. Create underclass components in a separate folders to make the structure clean and understandable. 
 
-4. Create Yandex Maps API
+4. Create Yandex Link 
+
 --------
 
 ## Third parties data used in the project: 
