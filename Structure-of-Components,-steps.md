@@ -37,7 +37,7 @@ npm install --save react-router
 
 1. [Font awesome icons ](https://fontawesome.com/)
 2. [Unspalsh](https://unsplash.com/)
-3. 
+3. [Yandex Maps](https://tech.yandex.com/maps/)
 
 --------
 ## Note during building the app:
