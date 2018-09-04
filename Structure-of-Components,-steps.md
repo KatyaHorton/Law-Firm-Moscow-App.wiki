@@ -13,21 +13,32 @@
 
 ## Steps of completing the project:
 
-1. Create "main components":
+1. Create "main components", which will render a main content:
 
 1) **Header.js**
 2) **NavBar.js**
 3) **MainSlide.js**
 4) **Footer.js**
-5) ****
+5) **ContactForm.js**
 
-2. Install ReactRouter
+2. Install ReactRouter, for easy manipulation between UIs:
 
 ```
 npm install --save react-router
 ```
 
+3. Create underclass components in a separate folders to make the structure clean and understandable. 
 
+4. Create Yandex Maps API
+--------
+
+## Third parties data used in the project: 
+
+1. [Font awesome icons ](https://fontawesome.com/)
+2. [Unspalsh](https://unsplash.com/)
+3. 
+
+--------
 ## Note during building the app:
 
 ### 1. Opacity
