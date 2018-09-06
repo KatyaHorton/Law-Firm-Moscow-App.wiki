@@ -40,7 +40,7 @@ Name, Surname fields and submit button should be the same classes as elements fr
 
 ### 6. Add email sending functionality using ReactJs.
 
-For detailed description of how to implement that feature, please visit []().
+For detailed description of how to implement that feature, please visit [Send emails with React and Node](https://github.com/KatyaHorton/Law-Firm-Moscow-App/wiki/Send-emails-with-React-and-Node).
 
 --------
 
