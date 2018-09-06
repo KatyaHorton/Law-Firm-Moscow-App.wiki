@@ -77,3 +77,37 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 	 this.setState({ [e.target.name]: e.target.value }) 
  }	
 ```
+
+6) Install **AXIOS** (Promise based HTTP client for the browser and node.js)
+
+```
+$ npm install axios
+```
+
+then add it to form-containing component:
+
+```Javascript
+import axios from 'axios'
+```
+
+7) Add ```handleSubmit``` function:
+
+```Javascript
+ async handleSubmit(e) {
+	 e.preventDefault()
+	 
+	 const { name, email, message } = this.state;
+	 
+	 const form = await axios.post('/api/form', {
+		  name, 
+		  email,
+		  message 
+	 })
+ }
+```
+
+8) Add ```handleSubmit``` to the constructor:
+
+```Javascript
+this.handleSubmit = this.handleSubmit.bind(this)
+```
