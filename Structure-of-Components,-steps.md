@@ -1,5 +1,7 @@
 ## Structure of Components: 
 
+Build a React app with a Node backed to send emails when a user submits a contact form.
+
 ## **App.js** component 
 
  1. Header.js
@@ -13,36 +15,32 @@
 
 ## Steps of completing the project:
 
-1. Create "main components", which will render a main content:
+###  1. Create "main components", which will render a main content:
 
 1) **Header.js**
 2) **NavBar.js**
 3) **MainSlide.js**
 4) **Footer.js**
 5) **ContactForm.js**
+6) **MessageForm.js**
 
-2. Install ReactRouter, for easy manipulation between UIs:
+### 2. Install ReactRouter, for easy manipulation between UIs:
 
 ```
 npm install --save react-router
 ```
 
-3. Create underclass components in a separate folders to make the structure clean and understandable. 
+### 3. Create underclass components in a separate folders to make the structure clean and understandable. 
 
-4. Create Yandex Link for displaying the location of the company 
+### 4. Create Yandex Link for displaying the location of the company 
 
-5. To use API in the project we install ``superagent`` library
+### 5. Create a popup Component (**MessageForm.js**) with 3 input fields (Name, Surname, Message) and a button (Submit).
 
-```
-npm install --save superagent
-```
+Name, Surname fields and submit button should be the same classes as elements from the **ContactForm.js**.
 
-- import the library to **News.js**
+### 6. Add email sending functionality using ReactJs.
 
-```
-import Request from 'superagent'
-```
-
+For detailed description of how to implement that feature, please visit []().
 
 --------
 
@@ -53,7 +51,7 @@ import Request from 'superagent'
 3. [Yandex Maps](https://tech.yandex.com/maps/)
 
 --------
-## Note during building the app:
+## Notes during building the app:
 
 ### 1. Opacity
 
@@ -76,4 +74,11 @@ React state content should not contain components
 ### 4. CORS
 
 To use APIs CORS should be enabled (class origin scripting)
+
+
+### 5. Conditional rendering 
+
+[Conditional rendering](https://reactjs.org/docs/conditional-rendering.html) allows to prevent component from rendering using ```null```.
+
+[Example from codepen](https://codepen.io/bastianalbers/pen/PWBYvz)
 
