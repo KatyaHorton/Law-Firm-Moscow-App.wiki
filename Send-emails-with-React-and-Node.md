@@ -111,3 +111,98 @@ import axios from 'axios'
 ```Javascript
 this.handleSubmit = this.handleSubmit.bind(this)
 ```
+
+9) Restructure your folders:
+
+- pack all the FE code to the **client** folder (apart from node_modules)
+- create a new index.js
+
+10) Run
+
+```
+$ npm init -y
+```
+
+then install necessary packages:
+
+```
+npm i --save express body-parser nodemailer nodemon concurrently
+```
+
+11) In **package.json**:
+
+- delete ```test``` from ```scripts```:
+```
+"test": "echo \"Error: no test specified\" && exit 1"
+```
+
+- add:
+
+```Javascript
+  "scripts": {
+	  "start": "node index.js",
+	  "server": "nodemon index.js",
+	  "client": "npm run start --prefix client",
+	  "dev": "concurrently \"npm run server\" \"npm run client \""
+}
+```
+
+12) In **index.js** (the empty one):
+```Javascript
+const express = require('express') 
+const bodyParser = require('body-parser')
+const nodemailer = require('nodemailer')
+const app = express()
+
+app.use(bodyParser.json())
+app.use(bodyParser.urlencoded({ extend: false }))
+
+app.post('/api/form', (req, res) => {
+	console.log(req.body)
+})
+
+const PORT = process.env.PORT || 3001
+app.listen(PORT, () => {
+	console.log(`Server listening on PORT ${PORT}`)
+})
+```
+
+13) Run
+```
+npm dev start
+```
+
+
+14) Use [Nodemailer](https://nodemailer.com/about/)
+
+- create account at [Ethereal](https://ethereal.email/)
+- for Gmail change given code to:
+```
+host: 'smtp.google.com',
+port: 487
+```
+
+15) **Note:** when you submit the info and have in displayed in terminal is because of: 
+
+```
+app.post('/api/form', (req, res) => {
+	console.log(req.body)
+})
+```
+
+That is where we will program **Nodemailer** to send emails for us.
+
+16) Nodemailer configuration:
+```
+const transporter = nodemailer.createTransport({
+    host: 'smtp.ethereal.email',
+    port: 587,
+    auth: {
+        user: 'l7dgnhad7rppr53q@ethereal.email',
+        pass: 'E2cBQPHZWBNHmjwRdB'
+    }
+});
+```
+
+
+
