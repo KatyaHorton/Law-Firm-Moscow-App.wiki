@@ -171,7 +171,9 @@ app.listen(PORT, () => {
 ```
 npm dev start
 ```
+**Note:** If that does not work in different tabs in the git run:
 
+```npm run server``` and ```npm run client```
 
 14) Use [Nodemailer](https://nodemailer.com/about/)
 
