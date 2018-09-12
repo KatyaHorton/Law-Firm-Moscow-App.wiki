@@ -42,6 +42,10 @@ Name, Surname fields and submit button should be the same classes as elements fr
 
 For detailed description of how to implement that feature, please visit [Send emails with React and Node](https://github.com/KatyaHorton/Law-Firm-Moscow-App/wiki/Send-emails-with-React-and-Node).
 
+### 7. Adjust form options depending on the UI
+
+
+##
 --------
 
 ## Third parties data used in the project: 
@@ -96,3 +100,7 @@ Run ```git branch tmp <commit-hash>```.
 This will save your changes in a new branch called tmp.
 
 If you would like to incorporate the changes you made into master, run ```git merge tmp``` from the ```master``` branch. You should be on the ```master``` branch after running ```git checkout master```.
+
+### 7. Control form submit
+
+[Control form submit](https://goshakkk.name/submit-time-validation-react/)
