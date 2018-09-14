@@ -44,6 +44,12 @@ For detailed description of how to implement that feature, please visit [Send em
 
 ### 7. Adjust form options depending on the UI
 
+Set the view of the form to the MessageForm depending on which button is clicked. 
+
+For that matter create a state 'messageView' in **App.js**, which is a boolean.
+
+That boolean will equal to true or false depending which button is pressed to open the form.
+
 
 ##
 --------
