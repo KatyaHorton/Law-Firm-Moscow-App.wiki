@@ -53,7 +53,13 @@ That boolean will equal to true or false depending which button is pressed to op
 
 ### 8. Pass ServiceItemsList and PracticeItemsList to the MainPage to render it there as well.
 
-Create a sudo components for ``ServiceItemsList`` (``ServiceMainPage`` & ``ServiceService`` in order to display them differently in different UIs)
+1. Render ```ServiceItemsList``` without text on the ```MainPage``` (pass props ```showText``` equal to ```true``` or ```false``` to ```ServiceItemsList``` from ```MainPage``` and ```Services``` accordingly)
+
+2. Render only 3 first items of ```PracticeItemsList``` on the ```MainPage``` by:
+- using same logic as in the ```ServiceItemsList```
+- using ```slice``` method
+
+
 --------
 
 ## Third parties data used in the project: 
