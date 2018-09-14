@@ -51,7 +51,9 @@ For that matter create a state 'messageView' in **App.js**, which is a boolean.
 That boolean will equal to true or false depending which button is pressed to open the form.
 
 
-##
+### 8. Pass ServiceItemsList and PracticeItemsList to the MainPage to render it there as well.
+
+Create a sudo components for ``ServiceItemsList`` (``ServiceMainPage`` & ``ServiceService`` in order to display them differently in different UIs)
 --------
 
 ## Third parties data used in the project: 
