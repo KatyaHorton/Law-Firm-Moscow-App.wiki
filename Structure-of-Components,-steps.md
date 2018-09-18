@@ -68,6 +68,9 @@ That boolean will equal to true or false depending which button is pressed to op
 2. [Unspalsh](https://unsplash.com/)
 3. [Yandex Maps](https://tech.yandex.com/maps/)
 4. [Google Fonts](https://fonts.google.com/)
+5. [Flat Icons](https://www.flaticon.com/)
+6. [Patterns Toptal](https://www.toptal.com/designers/)
+
 
 --------
 ## Notes during building the app:
