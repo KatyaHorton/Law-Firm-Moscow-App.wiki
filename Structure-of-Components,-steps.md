@@ -60,6 +60,8 @@ That boolean will equal to true or false depending which button is pressed to op
 - using ```slice``` method
 
 
+9. Use [Grunt Page Speed](https://www.npmjs.com/package/grunt-pagespeed)
+
 --------
 
 ## Third parties data used in the project: 
