@@ -62,6 +62,10 @@ That boolean will equal to true or false depending which button is pressed to op
 
 9. Use [Grunt Page Speed](https://www.npmjs.com/package/grunt-pagespeed)
 
+```
+npm install grunt-pagespeed --save-dev
+```
+
 --------
 
 ## Third parties data used in the project: 
