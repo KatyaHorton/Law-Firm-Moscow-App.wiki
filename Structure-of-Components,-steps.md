@@ -60,10 +60,37 @@ That boolean will equal to true or false depending which button is pressed to op
 - using ```slice``` method
 
 
-9. Use [Grunt Page Speed](https://www.npmjs.com/package/grunt-pagespeed)
+### 9. Style the web-page using CSS(mobile first)
 
+### 10. Make design responsive using CSS breakpoints and CSS grid.
+
+### 11. Add Accessibility Standards to the website: 
+
+1. Implement a skip link.
+
+Allow user who uses tap to navigate through the website to 'jump' directly to the main content skipping the navigation bar:
+
+HTML (XML) 
+```HTML
+//before the Nav Bar 
+<a href='#main-slide-title' className='skip-link'>
+Перейти к основной части сайта</a>
 ```
-npm install grunt-pagespeed --save-dev
+CSS
+```CSS
+.skip-link {
+	position: absolute;
+	top: -40px;
+	left: 0;
+	background: black;
+	color: white;
+	padding: 8px;
+	z-index: 111;
+}
+
+.skip-link:focus {
+	top: 0;
+}
 ```
 
 --------
