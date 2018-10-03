@@ -64,9 +64,9 @@ That boolean will equal to true or false depending which button is pressed to op
 
 ### 10. Make design responsive using CSS breakpoints and CSS grid.
 
-### 11. Add Accessibility Standards to the website: 
+### 11. Add Accessibility Standards to the website in accordance with ARIA: 
 
-1. Implement a skip link.
+#### 1. Implement a skip link.
 
 Allow user who uses tap to navigate through the website to 'jump' directly to the main content skipping the navigation bar:
 
@@ -92,6 +92,28 @@ CSS
 	top: 0;
 }
 ```
+#### 2. Remove offscreen content from tab-order (nav bar in our case)
+
+Find 'disappearing' elements (if unknown) using in console: 
+
+```
+document.activeElement
+```
+
+Change the visibility of the content in the tab-order in accordance with it's actual visibility:
+```CSS
+element {
+  visibility: hidden/visible;
+}
+```
+or alternatively (when appropriate):
+```CSS
+element {
+  display: none/block;
+}
+```
+
+#### . Run A11y Audit in Dev Tools and correct the webpage accordingly
 
 --------
 
@@ -103,6 +125,7 @@ CSS
 4. [Google Fonts](https://fonts.google.com/)
 5. [Flat Icons](https://www.flaticon.com/)
 6. [Patterns Toptal](https://www.toptal.com/designers/)
+7. [A11y Checklist](https://a11yproject.com/checklist)
 
 
 --------
