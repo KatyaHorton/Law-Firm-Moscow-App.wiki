@@ -63,6 +63,10 @@ so it will be 'passed' to all three buttons:
 
 Step 3. Restore focus after Popup window closed.
 
+Step 4. Trap focus inside the modal window.
+
+Trap focus with react with the help of [focus-trap-react](https://www.npmjs.com/package/focus-trap-react)
+
 
 ************** 
 
