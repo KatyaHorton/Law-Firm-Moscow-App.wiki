@@ -80,6 +80,7 @@ To follow A11y steps section [please press here](https://github.com/KatyaHorton/
 5. [Flat Icons](https://www.flaticon.com/)
 6. [Patterns Toptal](https://www.toptal.com/designers/)
 7. [A11y Checklist](https://a11yproject.com/checklist)
+8. [NPM](https://www.npmjs.com/)
 
 
 --------
