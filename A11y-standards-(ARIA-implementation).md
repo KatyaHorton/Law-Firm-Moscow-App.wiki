@@ -67,6 +67,7 @@ Step 4. Trap focus inside the modal window.
 
 Trap focus with react with the help of [focus-trap-react](https://www.npmjs.com/package/focus-trap-react)
 
+Step 5. Add Close button to Modal FocusTrap.
 
 ************** 
 
