@@ -71,4 +71,19 @@ Step 5. Add Close button to Modal FocusTrap.
 
 ************** 
 
-#### . Run A11y Audit in Dev Tools and correct the webpage accordingly
+#### 5. Add appropriate ```alt``` text attribute. 
+
+Use an empty alt attribute for any image that is decorative or not necessary for understanding the content of the page.
+
+```HTML
+alt=""
+```
+
+### 6. Add accessible names to buttons.
+```
+aria-label= 'name of the button'
+```
+
+#### 7. Run A11y Audit in Dev Tools and correct the webpage accordingly.
+
+Additional items to manually check.
