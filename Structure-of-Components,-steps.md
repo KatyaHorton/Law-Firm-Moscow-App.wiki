@@ -59,7 +59,6 @@ That boolean will equal to true or false depending which button is pressed to op
 - using same logic as in the ```ServiceItemsList```
 - using ```slice``` method
 
-
 ### 9. Style the web-page using CSS(mobile first)
 
 ### 10. Make design responsive using CSS breakpoints and CSS grid.
@@ -68,6 +67,13 @@ That boolean will equal to true or false depending which button is pressed to op
 
 To follow A11y steps section [please press here](https://github.com/KatyaHorton/Law-Firm-Moscow-App/wiki/A11y-standards-(ARIA-implementation)) 
 
+### 12. 
+
+### 13. Security steps: 
+
+1. Implement ```.gitignore ```. 
+
+To follow  ```.gitignore ``` steps section [please press here](https://github.com/KatyaHorton/Law-Firm-Moscow-App/wiki/Implementing-.gitignore-(&-.env))
 
 --------
 
