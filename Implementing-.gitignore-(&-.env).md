@@ -56,7 +56,10 @@ and that commend will ignore the folder named ```fooolderName```
 
 Used [video of Dev Coffee](https://www.youtube.com/watch?v=zDup0I2VGmk) as tutorial material.
 
+*********
 
+
+To access env vars at Heroku use that tutorial: [](https://devcenter.heroku.com/articles/config-vars)
 
 
 
